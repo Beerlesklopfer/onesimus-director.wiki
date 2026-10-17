@@ -2,6 +2,7 @@
 
 **Themen**
 
+- [architektur-vergleich](architektur-vergleich)
 - [container-dump](container-dump)
 - [grpc-api](grpc-api)
 - [mcp](mcp)
