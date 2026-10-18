@@ -1,6 +1,7 @@
 # Director Wiki
 
 - [Vollständigkeitsprüfung und Roadmap](https://github.com/Beerlesklopfer/onesimus-director/blob/development/docs/TODO-COMMANDS.md)
+- [Kommandozeilenparameter: Director, Konsole und File Daemon](kommandozeile)
 - [Befehlsübersicht](Commands)
 - [MCP-Server von oconsole (Tools mit Beispielen)](mcp)
 - [Typisierte gRPC-API (DirectorApi)](grpc-api)

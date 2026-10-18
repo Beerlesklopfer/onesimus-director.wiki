@@ -1,72 +1,33 @@
 **[Home](Home)**
 
-**Themen**
+<details>
+<summary>Themen</summary>
 
 - [architektur-vergleich](architektur-vergleich)
 - [container-dump](container-dump)
 - [grpc-api](grpc-api)
+- [kommandozeile](kommandozeile)
 - [mcp](mcp)
 
-**[Befehle](Commands)**
+</details>
+
+<details>
+<summary>Befehle</summary>
+
+- [Befehlsübersicht](Commands)
+- [Bareos-Originalreferenz](bareos-reference)
+
+<details>
+<summary>Konsolenbefehle</summary>
 
 - [add](add)
 - [autodisplay](autodisplay)
 - [automount](automount)
-- [bareos-reference](bareos-reference)
 - [cancel](cancel)
 - [configure](configure)
 - [create](create)
 - [delete](delete)
 - [disable](disable)
-- [dot-acl](dot-acl)
-- [dot-actiononpurge](dot-actiononpurge)
-- [dot-api](dot-api)
-- [dot-authorized](dot-authorized)
-- [dot-bvfs-cleanup](dot-bvfs-cleanup)
-- [dot-bvfs-clear-cache](dot-bvfs-clear-cache)
-- [dot-bvfs-get-jobids](dot-bvfs-get-jobids)
-- [dot-bvfs-lsdirs](dot-bvfs-lsdirs)
-- [dot-bvfs-lsfiles](dot-bvfs-lsfiles)
-- [dot-bvfs-restore](dot-bvfs-restore)
-- [dot-bvfs-update](dot-bvfs-update)
-- [dot-bvfs-versions](dot-bvfs-versions)
-- [dot-catalog](dot-catalog)
-- [dot-catalogs](dot-catalogs)
-- [dot-clients](dot-clients)
-- [dot-consoles](dot-consoles)
-- [dot-defaults](dot-defaults)
-- [dot-filesets](dot-filesets)
-- [dot-grpc](dot-grpc)
-- [dot-help](dot-help)
-- [dot-jobdefs](dot-jobdefs)
-- [dot-jobs](dot-jobs)
-- [dot-jobstatus](dot-jobstatus)
-- [dot-levels](dot-levels)
-- [dot-locations](dot-locations)
-- [dot-media](dot-media)
-- [dot-mediatypes](dot-mediatypes)
-- [dot-messages](dot-messages)
-- [dot-msgs](dot-msgs)
-- [dot-noop](dot-noop)
-- [dot-ovfs-latest](dot-ovfs-latest)
-- [dot-ovfs-ls](dot-ovfs-ls)
-- [dot-ovfs-status](dot-ovfs-status)
-- [dot-ovfs-tree](dot-ovfs-tree)
-- [dot-ovfs-versions](dot-ovfs-versions)
-- [dot-pools](dot-pools)
-- [dot-profiles](dot-profiles)
-- [dot-quit](dot-quit)
-- [dot-schedule](dot-schedule)
-- [dot-sql](dot-sql)
-- [dot-sqlcount](dot-sqlcount)
-- [dot-sqlschema](dot-sqlschema)
-- [dot-sqltables](dot-sqltables)
-- [dot-status](dot-status)
-- [dot-storage](dot-storage)
-- [dot-storages](dot-storages)
-- [dot-types](dot-types)
-- [dot-users](dot-users)
-- [dot-volstatus](dot-volstatus)
 - [enable](enable)
 - [estimate](estimate)
 - [exit](exit)
@@ -110,3 +71,74 @@
 - [version](version)
 - [wait](wait)
 - [whoami](whoami)
+
+</details>
+
+<details>
+<summary>Punktbefehle</summary>
+
+- [.acl](dot-acl)
+- [.actiononpurge](dot-actiononpurge)
+- [.api](dot-api)
+- [.authorized](dot-authorized)
+- [.catalog](dot-catalog)
+- [.catalogs](dot-catalogs)
+- [.clients](dot-clients)
+- [.consoles](dot-consoles)
+- [.defaults](dot-defaults)
+- [.filesets](dot-filesets)
+- [.grpc](dot-grpc)
+- [.help](dot-help)
+- [.jobdefs](dot-jobdefs)
+- [.jobs](dot-jobs)
+- [.jobstatus](dot-jobstatus)
+- [.levels](dot-levels)
+- [.locations](dot-locations)
+- [.media](dot-media)
+- [.mediatypes](dot-mediatypes)
+- [.messages](dot-messages)
+- [.msgs](dot-msgs)
+- [.noop](dot-noop)
+- [.pools](dot-pools)
+- [.profiles](dot-profiles)
+- [.quit](dot-quit)
+- [.schedule](dot-schedule)
+- [.sql](dot-sql)
+- [.sqlcount](dot-sqlcount)
+- [.sqlschema](dot-sqlschema)
+- [.sqltables](dot-sqltables)
+- [.status](dot-status)
+- [.storage](dot-storage)
+- [.storages](dot-storages)
+- [.types](dot-types)
+- [.users](dot-users)
+- [.volstatus](dot-volstatus)
+
+</details>
+
+<details>
+<summary>BVFS</summary>
+
+- [.bvfs_cleanup](dot-bvfs-cleanup)
+- [.bvfs_clear_cache](dot-bvfs-clear-cache)
+- [.bvfs_get_jobids](dot-bvfs-get-jobids)
+- [.bvfs_lsdirs](dot-bvfs-lsdirs)
+- [.bvfs_lsfiles](dot-bvfs-lsfiles)
+- [.bvfs_restore](dot-bvfs-restore)
+- [.bvfs_update](dot-bvfs-update)
+- [.bvfs_versions](dot-bvfs-versions)
+
+</details>
+
+<details>
+<summary>OVFS</summary>
+
+- [.ovfs_latest](dot-ovfs-latest)
+- [.ovfs_ls](dot-ovfs-ls)
+- [.ovfs_status](dot-ovfs-status)
+- [.ovfs_tree](dot-ovfs-tree)
+- [.ovfs_versions](dot-ovfs-versions)
+
+</details>
+
+</details>
